@@ -1,0 +1,8 @@
+{
+  "m365xtap-ps": {
+    "conceptualToc": "docs-conceptual/toc.yml",
+    "conceptualTocUrl": "/powershell/m365xtap-powershell/toc.json",
+    "referenceTocUrl": "/powershell/module/m365xtap-ps/toc.json",
+    "packageRoot": "m365xtap-ps"
+  }
+}

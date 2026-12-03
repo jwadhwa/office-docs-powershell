@@ -1,0 +1,4 @@
+- name: Microsoft 365 cross-tenant access PowerShell
+  href: index.md
+- name: Cmdlet reference
+  href: /powershell/module/microsoft.m365xtap/

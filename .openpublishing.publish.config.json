@@ -54,10 +54,22 @@
       "monikers": [],
       "open_to_public_contributors": false,
       "type_mapping": {
-        "Conceptual": "Content"
+        "Conceptual": "Content",
+        "ManagedReference": "Content",
+        "PowerShellCmdlet1": "Content",
+        "PowerShellModule1": "Content",
+        "RestApi": "Content"
       },
       "build_entry_point": "docs",
-      "monikerPath": []
+      "template_folder": "_themes",
+      "customized_tasks": {
+        "docset_prebuild": [
+          "_dependentPackages/MAML2Yaml/tools/Run.ps1"
+        ]
+      },
+      "monikerPath": [
+        "mapping/monikerMapping.json"
+      ]
     },
     {
       "docset_name": "officewebapps-ps",

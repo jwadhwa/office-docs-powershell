@@ -6,6 +6,9 @@
           "**/*.md",
           "**/*.yml"
         ],
+        "src": "docs-conceptual",
+        "version": "m365xtap-ps",
+        "dest": "m365xtap-powershell",
         "exclude": [
           "**/obj/**",
           "**/includes/**",
@@ -18,6 +21,32 @@
           "ThirdPartyNotices.md",
           "SECURITY.md"
         ]
+      },
+      {
+        "files": [
+          "**/*.yml"
+        ],
+        "exclude": [
+          "toc.yml"
+        ],
+        "src": "m365xtap-ps",
+        "version": "m365xtap-ps",
+        "dest": "module"
+      },
+      {
+        "files": [
+          "toc.yml"
+        ],
+        "src": "m365xtap-ps",
+        "version": "m365xtap-ps",
+        "dest": "module/m365xtap-ps"
+      },
+      {
+        "files": [
+          "**/*.yml"
+        ],
+        "src": "breadcrumb",
+        "dest": "breadcrumb"
       }
     ],
     "resource": [
@@ -35,12 +64,23 @@
         ]
       }
     ],
+    "versions": {
+      "m365xtap-ps": {
+        "dest": "m365xtap-ps"
+      }
+    },
     "overwrite": [],
     "externalReference": [],
     "globalMetadata": {
       "feedback_system": "Standard",
       "breadcrumb_path": "~/breadcrumb/m365xtap/toc.yml",
-      "permissioned-type": "public"
+      "permissioned-type": "public",
+      "author": "jwadhwa",
+      "ms.author": "jasmeetkaur",
+      "manager": "jasmeetkaur",
+      "ms.topic": "reference",
+      "ms.service": "m365xtap-powershell",
+      "ms.devlang": "powershell"
     },
     "fileMetadata": {},
     "template": []
